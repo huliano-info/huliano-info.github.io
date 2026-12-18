@@ -3,10 +3,10 @@
   "use strict";
 
   var PACKAGES = {
-    "100": { paid: 100, bonus: 0, total: 100, days: 14, month: 210, monthExact: 210, day: "7,00" },
-    "300": { paid: 300, bonus: 30, total: 330, days: 47, month: 191, monthExact: 300 / 330 * 210, day: "6,36" },
-    "500": { paid: 500, bonus: 100, total: 600, days: 85, month: 175, monthExact: 175, day: "5,83" },
-    "900": { paid: 900, bonus: 300, total: 1200, days: 171, month: 158, monthExact: 157.5, day: "5,25" }
+    "100": { paid: 100, bonus: 0, total: 100, days: 20, month: 150, monthExact: 150, day: "5,00" },
+    "300": { paid: 300, bonus: 30, total: 330, days: 66, month: 136, monthExact: 300 / 330 * 150, day: "4,55" },
+    "500": { paid: 500, bonus: 100, total: 600, days: 120, month: 125, monthExact: 125, day: "4,17" },
+    "900": { paid: 900, bonus: 300, total: 1200, days: 240, month: 113, monthExact: 112.5, day: "3,75" }
   };
 
   function pluralRu(n, one, few, many) {
